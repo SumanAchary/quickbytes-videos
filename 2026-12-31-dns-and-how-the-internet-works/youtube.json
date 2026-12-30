@@ -1,0 +1,19 @@
+{
+ "title": "DNS & How the Internet Works, Explained Simply | QuickBytes",
+ "description": "You type a name and a page opens, but computers only use numbers. Start with one simple file of names, see where it breaks, then follow one DNS lookup step by step: resolver, root server, .dev server and the final answer, plus packets, routers, caching and TTL.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The question: from a name to a number\n0:25 The simplest design: one file\n0:46 Where it breaks\n1:14 Split the work: DNS\n1:27 One lookup, step by step\n2:02 Getting the page: packets and routers\n2:15 Caching and TTL\n2:34 The cost of caching\n2:54 The pattern to remember\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #dns #quickbytes",
+ "tags": [
+  "dns",
+  "how dns works",
+  "dns explained",
+  "how the internet works",
+  "dns resolver",
+  "root server",
+  "ttl",
+  "dns caching",
+  "system design",
+  "system design for beginners",
+  "networking basics",
+  "quickbytes"
+ ],
+ "playlist": "System Design | Fundamentals"
+}

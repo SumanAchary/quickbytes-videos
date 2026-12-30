@@ -1,0 +1,19 @@
+{
+ "title": "Product of Array Except Self Explained Simply | LeetCode 238 Python | QuickBytes",
+ "description": "Learn how to solve LeetCode 238, Product of Array Except Self, step by step: first the simple way with two loops, then the faster O(n) way with prefix and suffix products and no division. Both solutions are typed live in Python, line by line.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:39 First idea: multiply all the others\n1:11 First version in Python, typed live\n1:41 Why it is slow\n2:04 Better idea: left product times right product\n2:32 Full walk-through\n3:32 The same idea in Java, C++ and JavaScript\n3:48 Better version in Python, typed live\n4:26 Comparison\n4:47 A common mistake\n5:02 The pattern to remember\n\nLeetCode problem: https://leetcode.com/problems/product-of-array-except-self/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+ "tags": [
+  "product of array except self",
+  "leetcode 238",
+  "leetcode python",
+  "prefix product",
+  "suffix product",
+  "prefix and suffix",
+  "arrays and hashing",
+  "data structures and algorithms",
+  "dsa",
+  "coding interview",
+  "python interview questions",
+  "quickbytes"
+ ],
+ "playlist": "DSA | Arrays & Hashing"
+}
