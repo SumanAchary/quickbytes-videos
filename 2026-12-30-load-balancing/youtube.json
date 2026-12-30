@@ -1,0 +1,18 @@
+{
+ "title": "Load Balancing, Explained Simply | QuickBytes",
+ "description": "How does one address use many servers? Learn load balancing step by step: the simplest idea and where it breaks, round robin, least connections, health checks, and what happens if the load balancer itself stops.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The problem\n0:16 The simplest idea\n0:29 Where it breaks\n0:50 Better idea: a load balancer\n1:13 Round robin and least connections\n1:57 Health checks: when a server stops\n2:21 The catch\n2:35 Recap: when you need it\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #loadbalancing #quickbytes",
+ "tags": [
+  "load balancing",
+  "load balancer",
+  "round robin",
+  "least connections",
+  "health check",
+  "system design",
+  "system design interview",
+  "system design for beginners",
+  "scalability",
+  "backend",
+  "quickbytes"
+ ],
+ "playlist": "System Design | Fundamentals"
+}
