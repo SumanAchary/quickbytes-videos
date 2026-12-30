@@ -1,0 +1,18 @@
+{
+ "title": "Trapping Rain Water Explained Simply | LeetCode 42 Python | QuickBytes",
+ "description": "Learn how to solve LeetCode 42, Trapping Rain Water, step by step: how high the water can go at one position, the simple O(n²) way, then the O(n) two-pointer solution, with Python code explained line by line.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:29 The key idea: look at one position\n1:19 The simple way\n1:43 Can we do better?\n1:55 The two-pointer idea\n2:40 Full walk-through\n3:21 Python code\n3:47 Special cases\n4:05 Comparison and recap\n\nLeetCode problem: https://leetcode.com/problems/trapping-rain-water/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+ "tags": [
+  "trapping rain water",
+  "leetcode 42",
+  "leetcode python",
+  "two pointers",
+  "leetcode hard",
+  "data structures and algorithms",
+  "dsa",
+  "coding interview",
+  "python interview questions",
+  "time complexity",
+  "quickbytes"
+ ],
+ "playlist": "DSA | Two Pointers"
+}

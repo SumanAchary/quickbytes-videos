@@ -1,0 +1,18 @@
+{
+ "title": "Two Sum Explained Simply | LeetCode 1 Python | QuickBytes",
+ "description": "Learn how to solve LeetCode 1, Two Sum, in two ways: trying every pair, then the faster O(n) way with a hash map, with Python code explained line by line.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:20 The simple way: try every pair\n0:40 The key idea: find the partner\n0:58 Walk-through\n1:19 Python code\n1:41 Comparison\n\nLeetCode problem: https://leetcode.com/problems/two-sum/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+ "tags": [
+  "two sum",
+  "leetcode 1",
+  "leetcode python",
+  "hash map",
+  "python dictionary",
+  "data structures and algorithms",
+  "dsa",
+  "coding interview",
+  "python interview questions",
+  "time complexity",
+  "quickbytes"
+ ],
+ "playlist": "DSA | Arrays & Hashing"
+}

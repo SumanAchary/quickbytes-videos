@@ -1,0 +1,17 @@
+{
+ "title": "Client-Server Architecture, Explained Simply | QuickBytes",
+ "description": "What happens when you open an app and the products appear? Learn what a client and a server are, follow one real request from your phone to the database and back, and see where this design has a weak point.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The problem\n0:20 A restaurant example\n0:32 Follow one real request\n1:07 Why not keep everything on your phone?\n1:34 The weak point\n1:50 Recap\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #clientserver #quickbytes",
+ "tags": [
+  "client server architecture",
+  "client server model",
+  "what is a server",
+  "request and response",
+  "system design",
+  "system design for beginners",
+  "system design interview",
+  "web basics",
+  "backend",
+  "quickbytes"
+ ],
+ "playlist": "System Design | Fundamentals"
+}
