@@ -1,0 +1,18 @@
+{
+ "title": "How TCP Works, Explained Simply | QuickBytes",
+ "description": "How does a photo reach your friend in one piece when the internet can lose packets or mix up their order? Follow six packets step by step: just sending them, waiting for a reply, and then how TCP does it with a handshake, numbers, replies and resending.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The problem\n0:17 The simplest idea: just send it\n0:26 Where it breaks\n0:39 Wait for a reply\n1:07 TCP says hello: the three-way handshake\n1:31 Numbers, replies and resending\n2:15 How fast can we send?\n2:38 When to use TCP or UDP\n2:54 Recap\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #tcp #quickbytes",
+ "tags": [
+  "how tcp works",
+  "tcp explained",
+  "three way handshake",
+  "tcp vs udp",
+  "networking basics",
+  "tcp retransmission",
+  "congestion control",
+  "computer networks",
+  "system design",
+  "system design for beginners",
+  "quickbytes"
+ ],
+ "playlist": "System Design | Fundamentals"
+}
