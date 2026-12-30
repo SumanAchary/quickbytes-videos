@@ -1,0 +1,18 @@
+{
+ "title": "CAP Theorem, Explained Simply | QuickBytes",
+ "description": "The CAP theorem sounds scary, but the idea is small. Follow one wallet app from a single database to two copies, see what happens when the network between them breaks, and learn how to choose between consistency and availability.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The simplest design\n0:36 Where it breaks: a network partition\n1:04 Two choices: consistency or availability\n1:27 The three letters: C, A and P\n2:07 How to choose\n2:32 Recap\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #captheorem #quickbytes",
+ "tags": [
+  "cap theorem",
+  "consistency vs availability",
+  "partition tolerance",
+  "distributed systems",
+  "system design",
+  "system design interview",
+  "system design for beginners",
+  "databases",
+  "network partition",
+  "backend",
+  "quickbytes"
+ ],
+ "playlist": "System Design | Fundamentals"
+}

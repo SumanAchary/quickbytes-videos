@@ -1,0 +1,18 @@
+{
+ "title": "Top K Frequent Elements Explained Simply | LeetCode 347 | QuickBytes",
+ "description": "Learn how to solve LeetCode 347, Top K Frequent Elements, step by step: first count and sort, then the faster O(n) way with a hash map and shelves (bucket sort). Both solutions are typed live in Python, line by line.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:30 First idea: count and sort\n1:02 First version in Python, typed live\n1:25 Why it is slow\n1:45 Better idea: a scoreboard and shelves\n2:20 Full walk-through\n2:59 The same tool in Java, C++ and JavaScript\n3:13 Better version in Python, typed live\n3:53 Comparison\n4:13 A common mistake\n4:28 The pattern to remember\n\nLeetCode problem: https://leetcode.com/problems/top-k-frequent-elements/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+ "tags": [
+  "top k frequent elements",
+  "leetcode 347",
+  "leetcode python",
+  "bucket sort",
+  "hash map",
+  "python dictionary",
+  "data structures and algorithms",
+  "dsa",
+  "coding interview",
+  "python interview questions",
+  "quickbytes"
+ ],
+ "playlist": "DSA | Arrays & Hashing"
+}
