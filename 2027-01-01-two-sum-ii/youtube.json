@@ -1,0 +1,18 @@
+{
+  "title": "Two Sum II Explained Simply | LeetCode 167 Python | QuickBytes",
+  "description": "Find two numbers in a sorted list that add up to a target: first by trying every pair, then with two pointers that start at both ends and need no extra memory.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:33 The first idea: try every pair\n1:00 First code, typed live\n1:16 Why it is slow\n1:31 The better idea: start at both ends\n1:54 Walk-through, step by step\n2:19 Is it safe to throw a number away?\n2:34 The same idea in any language\n2:45 The better code, typed live\n3:13 Compare time and memory\n3:29 A common mistake, and the pattern to remember\n\nLeetCode problem: https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "two sum ii",
+    "leetcode 167",
+    "two sum ii input array is sorted",
+    "two pointers",
+    "sorted array",
+    "python",
+    "dsa",
+    "leetcode",
+    "coding interview",
+    "data structures and algorithms",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Two Pointers"
+}
