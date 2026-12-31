@@ -1,0 +1,18 @@
+{
+  "title": "Longest Consecutive Sequence Explained Simply | LeetCode 128 Python | QuickBytes",
+  "description": "Learn how to find the longest run of consecutive numbers in an unsorted list: first the simple way that searches the list again and again, then the O(n) way with a set. Both solutions are typed live and explained step by step.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:30 The first idea, by hand\n0:59 First code, typed live\n1:21 Why it is slow\n1:44 A better idea: a set, and where to start\n2:13 Walk-through, step by step\n2:50 Sets in Python, JavaScript, Java and C++, then the better code\n3:27 A loop inside a loop: is it slow?\n3:47 One common mistake\n3:57 The pattern to remember\n\nLeetCode problem: https://leetcode.com/problems/longest-consecutive-sequence/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "longest consecutive sequence",
+    "leetcode 128",
+    "longest consecutive sequence python",
+    "leetcode python",
+    "hash set",
+    "arrays and hashing",
+    "dsa",
+    "coding interview",
+    "data structures and algorithms",
+    "python for beginners",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Arrays & Hashing"
+}
