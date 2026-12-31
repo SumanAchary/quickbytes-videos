@@ -1,0 +1,18 @@
+{
+  "title": "Latency vs Throughput, Explained Simply | QuickBytes",
+  "description": "Latency is how long one thing takes, and throughput is how many things you finish in one second. See the difference with a coffee shop, a server, a bus and a taxi.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 Two different questions\n0:18 A coffee shop with one barista\n0:31 More workers: what changes, what does not\n0:58 Faster work helps both\n1:13 The same idea on a server\n1:36 The trade-off: bus, taxi and batching\n2:00 The average trap and p99\n2:21 What should you care about?\n2:33 Recap\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #latency #quickbytes",
+  "tags": [
+    "latency vs throughput",
+    "latency",
+    "throughput",
+    "system design",
+    "system design interview",
+    "p99 latency",
+    "performance",
+    "backend",
+    "scalability",
+    "batching",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Fundamentals"
+}
