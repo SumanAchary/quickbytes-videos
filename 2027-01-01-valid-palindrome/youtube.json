@@ -1,0 +1,17 @@
+{
+  "title": "Valid Palindrome Explained Simply | LeetCode 125 Python | QuickBytes",
+  "description": "Learn how to check whether a text is a palindrome: first with a clean copy, then with two pointers that need almost no extra memory.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:27 The first idea: clean and turn around\n0:49 First code, typed live\n1:14 The memory it uses\n1:25 The better idea: two pointers\n1:43 Walk-through, step by step\n2:19 The same idea in any language\n2:30 The better code, typed live\n3:00 Compare time and memory\n3:14 A common mistake, and the pattern to remember\n\nLeetCode problem: https://leetcode.com/problems/valid-palindrome/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "valid palindrome",
+    "leetcode 125",
+    "two pointers",
+    "python",
+    "dsa",
+    "leetcode",
+    "coding interview",
+    "palindrome",
+    "data structures and algorithms",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Two Pointers"
+}
