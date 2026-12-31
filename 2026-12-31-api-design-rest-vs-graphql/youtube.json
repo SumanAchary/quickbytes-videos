@@ -1,0 +1,18 @@
+{
+  "title": "API Design: REST vs GraphQL, Explained Simply | QuickBytes",
+  "description": "Learn how to design an API. We start with one address for every action, see why it gets messy, bring in order with REST, and then see what GraphQL solves and what it costs.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 What is an API?\n0:17 The simplest idea: one address for every action\n0:37 REST: think in things, not actions\n1:05 Where REST hurts: too many trips, too much data\n1:33 GraphQL: ask for exactly what you need\n1:53 What GraphQL costs: caching and limits\n2:11 How to choose\n2:26 Four rules that help\n2:40 Recap\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #api #quickbytes",
+  "tags": [
+    "rest vs graphql",
+    "api design",
+    "rest api explained",
+    "graphql explained",
+    "what is an api",
+    "what is rest",
+    "system design",
+    "system design for beginners",
+    "system design interview",
+    "backend development",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Fundamentals"
+}
