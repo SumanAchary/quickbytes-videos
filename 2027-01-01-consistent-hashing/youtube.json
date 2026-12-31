@@ -1,0 +1,19 @@
+{
+  "title": "Consistent Hashing, Explained Simply | QuickBytes",
+  "description": "Which server has my data? See why dividing by the number of servers moves about 80% of the data when you add one, and how a hash ring with virtual nodes moves only a small part.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The problem: which server has my data?\n0:23 The simple idea: hash, divide, take the rest\n0:42 Where it breaks: a fifth server\n1:16 The better idea: a ring\n1:45 Add a server, lose a server\n2:09 Fair shares with virtual nodes\n2:35 Used in real systems\n2:45 Put it together\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #consistenthashing #quickbytes",
+  "tags": [
+    "consistent hashing",
+    "hash ring",
+    "virtual nodes",
+    "system design",
+    "system design interview",
+    "distributed systems",
+    "load distribution",
+    "cassandra",
+    "dynamo",
+    "scalability",
+    "backend",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Fundamentals"
+}
