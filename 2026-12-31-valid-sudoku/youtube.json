@@ -1,0 +1,18 @@
+{
+  "title": "Valid Sudoku Explained Simply | LeetCode 36 Python | QuickBytes",
+  "description": "Learn how to check if a sudoku board is valid: first the simple way that compares every cell, then the better way that remembers each number in sets. Both solutions are typed live and explained step by step.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:31 The first idea, by hand\n0:53 First code, typed live\n1:24 Why it is slow\n1:34 A better idea: remember what you saw\n1:58 Walk-through, step by step\n2:28 How to find the box number\n2:54 Sets in Python, Java, C++ and JavaScript\n3:06 The better code, typed live\n3:38 Compare the two\n3:52 One common mistake, and the pattern\n\nLeetCode problem: https://leetcode.com/problems/valid-sudoku/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "valid sudoku",
+    "leetcode 36",
+    "valid sudoku python",
+    "leetcode python",
+    "hash set",
+    "arrays and hashing",
+    "dsa",
+    "coding interview",
+    "data structures and algorithms",
+    "python for beginners",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Arrays & Hashing"
+}
