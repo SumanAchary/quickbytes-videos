@@ -1,0 +1,18 @@
+{
+  "title": "Forward vs Reverse Proxy, Explained Simply | QuickBytes",
+  "description": "Learn what a proxy is, and the difference between a forward proxy and a reverse proxy. We start with no proxy at all, see what goes wrong on each side, and add the right one step by step.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 What is a proxy?\n0:13 The simplest design\n0:27 The problem on the client side\n0:44 Forward proxy\n1:04 The problem on the server side\n1:20 Reverse proxy\n1:34 A hotel example\n1:50 What a reverse proxy can do\n2:12 Be careful: one proxy is not enough\n2:22 How to remember the difference\n2:36 Recap\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #proxy #quickbytes",
+  "tags": [
+    "forward proxy",
+    "reverse proxy",
+    "forward vs reverse proxy",
+    "what is a proxy",
+    "proxy server explained",
+    "system design",
+    "system design for beginners",
+    "load balancing",
+    "caching",
+    "system design interview",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Fundamentals"
+}
