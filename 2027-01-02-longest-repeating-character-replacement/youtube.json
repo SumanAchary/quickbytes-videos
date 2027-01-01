@@ -1,0 +1,18 @@
+{
+  "title": "Longest Repeating Character Replacement Explained Simply | LeetCode 424 Python | QuickBytes",
+  "description": "Change up to k letters and find the longest part where all letters are the same. We start with the first idea, check every part and type the code, then see why it is slow and build the sliding window step by step.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:35 The first idea\n1:10 First code, typed live\n1:36 Why it is slow\n1:48 The better idea: a sliding window\n2:07 Walk-through\n2:58 The dictionary in any language\n3:09 The better code, typed live\n3:40 Compare the two\n3:54 A common mistake, and the pattern\n\nLeetCode problem: https://leetcode.com/problems/longest-repeating-character-replacement/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "leetcode 424",
+    "longest repeating character replacement",
+    "sliding window",
+    "leetcode python",
+    "dsa",
+    "coding interview",
+    "python",
+    "hash map",
+    "two pointers",
+    "data structures and algorithms",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Sliding Window"
+}
