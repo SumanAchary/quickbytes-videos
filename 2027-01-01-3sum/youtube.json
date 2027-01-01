@@ -1,0 +1,18 @@
+{
+  "title": "3Sum Explained Simply | LeetCode 15 Python | QuickBytes",
+  "description": "Find every group of three numbers that adds up to zero: first by trying all groups with three loops, then by fixing one number and finding the other two with two pointers.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:29 The first idea: try every group of three\n0:51 First code, typed live\n1:13 Why it is slow\n1:24 The better idea: fix one number\n1:46 Walk-through, step by step\n2:39 Any language, and the better code typed live\n3:29 Compare the work\n3:46 A common mistake, and the pattern to remember\n\nLeetCode problem: https://leetcode.com/problems/3sum/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "3sum",
+    "leetcode 15",
+    "three sum",
+    "two pointers",
+    "sorted array",
+    "python",
+    "dsa",
+    "leetcode",
+    "coding interview",
+    "data structures and algorithms",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Two Pointers"
+}
