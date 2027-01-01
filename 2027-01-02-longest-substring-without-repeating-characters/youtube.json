@@ -1,0 +1,18 @@
+{
+  "title": "Longest Substring Without Repeating Characters Explained Simply | LeetCode 3 | QuickBytes",
+  "description": "Find the longest part of a text where no letter appears twice. We start with the first idea, try every start and type the code, then see why it is slow and build the sliding window step by step.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:29 The first idea\n1:00 First code, typed live\n1:24 Why it is slow\n1:35 The better idea: a sliding window\n2:02 Walk-through\n2:33 The set in any language\n2:46 The better code, typed live\n3:20 Compare the two\n3:34 A common mistake\n3:44 The pattern to remember\n\nLeetCode problem: https://leetcode.com/problems/longest-substring-without-repeating-characters/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "leetcode 3",
+    "longest substring without repeating characters",
+    "sliding window",
+    "leetcode python",
+    "dsa",
+    "coding interview",
+    "python",
+    "hash set",
+    "two pointers",
+    "data structures and algorithms",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Sliding Window"
+}
