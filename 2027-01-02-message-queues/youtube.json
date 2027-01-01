@@ -1,0 +1,19 @@
+{
+  "title": "Message Queues Explained Simply | QuickBytes",
+  "description": "What must happen right now, and what can wait a few seconds? We start with a shop that does everything at once, see where it breaks, and add a message queue step by step: producers, consumers, retries, idempotent work and dead letter queues.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 An online shop\n0:11 The simplest design: all at once\n0:28 Where it breaks\n0:48 A better question\n1:01 The message queue\n1:16 Like a restaurant kitchen\n1:31 Producers and consumers\n1:48 What if a consumer crashes?\n2:02 The same note can arrive twice\n2:24 Dead letter queue\n2:36 When to use a queue\n2:50 Recap\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #messagequeue #quickbytes",
+  "tags": [
+    "message queue",
+    "message queues explained",
+    "system design",
+    "producer consumer",
+    "dead letter queue",
+    "idempotent",
+    "asynchronous processing",
+    "rabbitmq",
+    "amazon sqs",
+    "kafka",
+    "system design interview",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Building Blocks"
+}
