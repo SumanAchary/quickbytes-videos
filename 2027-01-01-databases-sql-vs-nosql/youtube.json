@@ -1,0 +1,19 @@
+{
+  "title": "Databases (SQL vs NoSQL), Explained Simply | QuickBytes",
+  "description": "SQL or NoSQL? Build a small online shop, see why one file is not enough, what SQL tables are good at, where they get hard, what the NoSQL family offers, and how to choose.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The shop, and the simplest idea: one file\n0:30 SQL: tables, joins and transactions\n1:02 Where SQL gets hard\n1:24 NoSQL: a family of four\n1:59 The price of NoSQL\n2:12 How to choose\n2:43 Put it together\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #databases #quickbytes",
+  "tags": [
+    "sql vs nosql",
+    "databases",
+    "sql",
+    "nosql",
+    "postgresql",
+    "mongodb",
+    "redis",
+    "cassandra",
+    "system design",
+    "system design interview",
+    "transactions",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Building Blocks"
+}
