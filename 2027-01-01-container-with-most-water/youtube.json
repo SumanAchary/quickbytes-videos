@@ -1,0 +1,18 @@
+{
+  "title": "Container With Most Water Explained Simply | LeetCode 11 Python | QuickBytes",
+  "description": "Find the two walls that hold the most water: first by trying every pair, then with two pointers that start at both ends and always move the lower wall.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:33 The first idea: try every pair\n0:57 First code, typed live, and why it is slow\n1:26 The better idea: start at both ends\n1:56 Walk-through, step by step\n2:36 Any language, and the better code typed live\n3:16 Compare the work\n3:31 Two common mistakes\n3:45 The pattern to remember\n\nLeetCode problem: https://leetcode.com/problems/container-with-most-water/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "container with most water",
+    "leetcode 11",
+    "two pointers",
+    "brute force",
+    "python",
+    "dsa",
+    "leetcode",
+    "leetcode medium",
+    "coding interview",
+    "data structures and algorithms",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Two Pointers"
+}
