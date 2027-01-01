@@ -1,0 +1,18 @@
+{
+  "title": "Heartbeat & Health Checks, Explained Simply | QuickBytes",
+  "description": "How does a system notice that a server is down? Start with simply trusting the servers, see why that fails, then add health checks, heartbeats, and the two questions: are you alive, and are you ready?\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The question: is this server alive?\n0:10 The simplest design: just trust\n0:24 Where it breaks\n0:40 Health checks: ask the server\n0:57 Heartbeats: the server speaks first\n1:17 When do we say a server is dead?\n1:41 Alive, but not useful: liveness and readiness\n2:11 What happens after a failure\n2:24 A common mistake\n2:39 Put it together\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #healthchecks #quickbytes",
+  "tags": [
+    "heartbeat",
+    "health check",
+    "load balancer",
+    "liveness probe",
+    "readiness probe",
+    "kubernetes",
+    "failure detection",
+    "high availability",
+    "system design",
+    "system design interview",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Building Blocks"
+}
