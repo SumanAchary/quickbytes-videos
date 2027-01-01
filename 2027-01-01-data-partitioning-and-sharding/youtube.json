@@ -1,0 +1,19 @@
+{
+  "title": "Data Partitioning & Sharding, Explained Simply | QuickBytes",
+  "description": "What do you do when one database can't hold all your data? See why a bigger computer and copies only help for a while, how sharding splits the data, and how to choose a good shard key.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The idea: cut the data into pieces\n0:13 One database, and where it breaks\n0:33 First fixes: a bigger computer, copies\n0:53 Sharding, like a library with two rooms\n1:11 The shard key\n1:21 Sharding by range, and the hot spot\n1:40 Sharding by hash\n2:01 The price you pay\n2:17 How to choose a good shard key\n2:35 What to try before sharding\n2:48 Put it together\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #sharding #quickbytes",
+  "tags": [
+    "sharding",
+    "data partitioning",
+    "database sharding",
+    "shard key",
+    "hash sharding",
+    "range sharding",
+    "hot spot",
+    "system design",
+    "system design interview",
+    "scalability",
+    "databases",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Fundamentals"
+}
