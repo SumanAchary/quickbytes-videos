@@ -1,0 +1,18 @@
+{
+  "title": "Database Replication Explained Simply | QuickBytes",
+  "description": "Why one database is not enough, and how copies help. We start with one app and one database, add a leader and followers, and look at waiting or not waiting, replication lag, failover and split brain.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The idea\n0:11 The simplest design\n0:21 What goes wrong\n0:39 Leader and followers\n1:00 When is a write finished?\n1:38 The old picture: replication lag\n1:59 When the leader dies\n2:22 Replication is not a backup\n2:35 Recap\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #databases #quickbytes",
+  "tags": [
+    "database replication",
+    "system design",
+    "leader follower replication",
+    "synchronous vs asynchronous replication",
+    "replication lag",
+    "failover",
+    "split brain",
+    "read replicas",
+    "databases",
+    "system design interview",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Building Blocks"
+}
