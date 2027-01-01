@@ -1,0 +1,18 @@
+{
+  "title": "Best Time to Buy & Sell Stock Explained Simply | LeetCode 121 Python | QuickBytes",
+  "description": "Find the biggest profit from one buy and one later sell: first by trying every pair of days, then in one walk that only remembers the lowest price so far.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:30 The first idea: try every pair of days\n0:53 First code, typed live, and why it is slow\n1:22 The better idea: the cheapest day before today\n1:39 Walk-through, step by step\n2:11 Any language, and the better code typed live\n2:44 Compare time and space\n2:55 A common mistake\n3:08 The pattern to remember\n\nLeetCode problem: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "best time to buy and sell stock",
+    "leetcode 121",
+    "sliding window",
+    "brute force",
+    "python",
+    "dsa",
+    "leetcode",
+    "leetcode easy",
+    "coding interview",
+    "data structures and algorithms",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Sliding Window"
+}
