@@ -1,0 +1,19 @@
+{
+  "title": "Minimum Window Substring Explained Simply | LeetCode 76 Python | QuickBytes",
+  "description": "Find the smallest part of a text that holds every letter you need. We start with the first idea, check every part and type the code, then see why it is slow and build the grow and shrink window step by step, with every value shown.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:45 The first idea\n1:12 First code, typed live\n1:35 Why it is slow\n1:52 The better idea: grow, then shrink\n2:24 One number: missing\n2:43 Walk-through\n3:41 The counting tool in four languages\n3:53 Better code, typed live\n4:47 Compare the two\n5:10 A common mistake\n5:20 Two things to remember\n\nLeetCode problem: https://leetcode.com/problems/minimum-window-substring/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "leetcode 76",
+    "minimum window substring",
+    "sliding window",
+    "leetcode hard",
+    "leetcode python",
+    "python counter",
+    "two pointers",
+    "dsa",
+    "coding interview",
+    "strings",
+    "data structures and algorithms",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Sliding Window"
+}
