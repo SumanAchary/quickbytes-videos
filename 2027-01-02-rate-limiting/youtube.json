@@ -1,0 +1,19 @@
+{
+  "title": "Rate Limiting Explained Simply | QuickBytes",
+  "description": "How do you stop one user from using up your whole server? We start with no limit at all, see what goes wrong, try a simple counter for each minute, find the hole in it, and then build the token bucket step by step.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 What it is\n0:11 No limit: what goes wrong\n0:38 A first rule: the fixed window\n0:57 The hole at the border\n1:14 The token bucket\n1:48 How to say no: 429\n2:05 Many servers, one shared counter\n2:28 Who do we count?\n2:40 Recap\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #ratelimiting #quickbytes",
+  "tags": [
+    "rate limiting",
+    "rate limiter",
+    "token bucket",
+    "fixed window",
+    "system design",
+    "429 too many requests",
+    "retry after",
+    "redis",
+    "api design",
+    "system design interview",
+    "building blocks",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Building Blocks"
+}
