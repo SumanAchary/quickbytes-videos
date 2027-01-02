@@ -1,0 +1,19 @@
+{
+  "title": "Bloom Filters Explained Simply | QuickBytes",
+  "description": "How can a tiny helper tell you if it has seen a name before, without keeping the name? We start with asking the database every time, see why that is too much work, and build a Bloom filter step by step with a row of lamps.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The idea\n0:12 The simplest way: ask the database\n0:34 Keep all names in memory\n0:46 A strange question\n1:04 How it works: a row of lamps\n1:24 Ask the lamps\n1:46 Where the mistake comes from\n2:04 How big must it be?\n2:16 One limit: you cannot remove a name\n2:28 Real use: Cassandra\n2:38 Recap\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #bloomfilter #quickbytes",
+  "tags": [
+    "bloom filter",
+    "bloom filters explained",
+    "system design",
+    "probabilistic data structure",
+    "false positive",
+    "hash functions",
+    "cassandra",
+    "databases",
+    "system design interview",
+    "data structures",
+    "building blocks",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Building Blocks"
+}
