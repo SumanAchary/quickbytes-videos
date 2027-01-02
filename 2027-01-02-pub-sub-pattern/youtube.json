@@ -1,0 +1,19 @@
+{
+  "title": "Pub/Sub Pattern Explained Simply | QuickBytes",
+  "description": "One event, and many teams that want to know about it. We start with a shop where the order service calls everybody, see where it breaks, and build publish/subscribe step by step: topics, publishers, subscribers, and what to be careful about.\n\nLearn more system design: https://quickbytes.dev/practice\n\n0:00 The idea: a video channel\n0:15 The simplest design: call everybody\n0:33 Where it breaks\n0:49 Publish and subscribe\n1:13 One more listener\n1:25 Message queue or pub/sub?\n1:50 What to be careful about\n2:18 Well known tools\n2:26 When to use it\n2:40 Recap\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#systemdesign #pubsub #quickbytes",
+  "tags": [
+    "pub sub",
+    "publish subscribe pattern",
+    "pub sub explained",
+    "system design",
+    "message queue vs pub sub",
+    "event driven",
+    "kafka",
+    "google pub sub",
+    "amazon sns",
+    "redis pub sub",
+    "system design interview",
+    "quickbytes"
+  ],
+  "playlist": "System Design | Building Blocks"
+}
