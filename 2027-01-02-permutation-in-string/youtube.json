@@ -1,0 +1,19 @@
+{
+  "title": "Permutation in String Explained Simply | LeetCode 567 Python | QuickBytes",
+  "description": "Is some order of a short word hiding inside a longer text? We start with the first idea, sort every part and type the code, then see why it is slow and build a sliding window of fixed size step by step.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:31 The first idea\n0:59 First code, typed live\n1:22 Why it is slow\n1:34 The better idea: a fixed window\n1:56 Walk-through\n2:20 The counting tool, and the better code\n2:56 Compare the two\n3:14 A common mistake\n3:25 The pattern\n\nLeetCode problem: https://leetcode.com/problems/permutation-in-string/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "leetcode 567",
+    "permutation in string",
+    "sliding window",
+    "fixed size window",
+    "leetcode python",
+    "python counter",
+    "dsa",
+    "coding interview",
+    "hash map",
+    "strings",
+    "data structures and algorithms",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Sliding Window"
+}
