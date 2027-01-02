@@ -1,0 +1,19 @@
+{
+  "title": "Sliding Window Maximum Explained Simply | LeetCode 239 Python | QuickBytes",
+  "description": "Find the biggest number in every window of a list. We start with the first idea and type the code, see why it reads the same numbers again and again, and then build the better way with a deque, step by step, with every value shown.\n\nPractice this and 370+ more problems: https://quickbytes.dev/practice\n\n0:00 The problem\n0:52 The first idea\n1:03 First code, typed live\n1:20 Why it is slow\n1:32 The better idea: which numbers can we forget?\n2:19 Walk-through\n3:16 The deque in four languages\n3:34 Save positions, not numbers\n3:45 Better code, typed live\n4:17 Compare the two\n4:37 A common mistake\n4:47 Two things to remember\n\nLeetCode problem: https://leetcode.com/problems/sliding-window-maximum/\n\nABOUT QUICKBYTES\nEngineering knowledge, distilled.\nPosts, courses, and 370+ practice problems across DSA and System Design. Everything an engineer needs to grow, in one place.\nhttps://quickbytes.dev\n\n#leetcode #python #dsa #quickbytes",
+  "tags": [
+    "leetcode 239",
+    "sliding window maximum",
+    "monotonic deque",
+    "monotonic queue",
+    "sliding window",
+    "python deque",
+    "leetcode hard",
+    "leetcode python",
+    "coding interview",
+    "dsa",
+    "data structures and algorithms",
+    "quickbytes"
+  ],
+  "playlist": "DSA | Sliding Window"
+}
